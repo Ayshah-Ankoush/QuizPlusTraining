@@ -48,4 +48,21 @@ public class employee {
                 ", dateOfBirth=" + dateOfBirth +
                 '}';
     }
+
+    public double  calculationQA(){
+        System.out.println("calculation for QA position ");
+        return 1000;
+    }
+    public double  calculationBE(){
+        System.out.println("calculation for BE position ");
+        return 12000;
+    }
+    public double  calculationFE(){
+        System.out.println("calculation for FE position ");
+        return 2999;
+    }
+    public double  calculationHR(){
+        System.out.println("calculation for HR position ");
+        return 49900;
+    }
 }

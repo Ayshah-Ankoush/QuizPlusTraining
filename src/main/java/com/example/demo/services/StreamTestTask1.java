@@ -1,10 +1,8 @@
 package com.example.demo.services;
 import com.example.demo.models.employee;
 
-import java.util.Arrays;
-import java.util.Date;
-import java.util.List;
-import java.util.Map;
+import java.util.*;
+import java.util.function.Function;
 import java.util.stream.Collectors;
 
 public class StreamTestTask1 {
@@ -37,6 +35,23 @@ public class StreamTestTask1 {
 
         System.out.println(partA3);
 
+ //***************************************************************************************************************//
+        Map<employee.Position , Function<employee,Double>>eachPosSalary=new HashMap<>();
+        eachPosSalary.put(employee.Position.QA,employee::calculationQA);
+        eachPosSalary.put(employee.Position.BE,employee::calculationBE);
+        eachPosSalary.put(employee.Position.FE,employee::calculationFE);
+        eachPosSalary.put(employee.Position.HR,employee::calculationHR);
+
+        employee e = emp.get(1);
+        double salary = eachPosSalary
+                .get(e.getPosition())
+                .apply(e);
+
+
     }
+
+
+
+
 
 }
