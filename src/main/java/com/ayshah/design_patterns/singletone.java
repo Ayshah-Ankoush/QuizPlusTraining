@@ -2,7 +2,7 @@ package com.ayshah.design_patterns;
 
 public class singletone {
 
-    public static singletone instance ;
+    private static singletone instance ;
 
     private singletone(){
 
